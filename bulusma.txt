@@ -1,0 +1,14 @@
+konsol Failed to load resource: the server responded with a status of 404 (File not found)
+okunan kod uzunlugu 45 EY2:
+konsol Failed to load resource: the server responded with a status of 404 (Not Found)
+MONITOR ACILDI 1
+[ WARN:0@27.789] global loadsave.cpp:279 findDecoder imread_('‰PNG
+
+'): can't open/read file: check file path/integrity
+konsol Failed to load resource: net::ERR_EMPTY_RESPONSE
+Traceback (most recent call last):
+  File "/home/runner/work/ekran/ekran/test/bulusma.py", line 33, in <module>
+    k2=cv2.QRCodeDetector().detectAndDecode(cv2.imread((pg.screenshot(path=f'{OUT}/9-geri.png') or f'{OUT}/9-geri.png')))[0]
+       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+cv2.error: OpenCV(5.1.0) /io/opencv/modules/objdetect/src/qrcode.cpp:27: error: (-215:Assertion failed) !img.empty() in function 'checkQRInputImage'
+

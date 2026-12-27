@@ -1,0 +1,18 @@
+14:22:21 hazir
+14:25:26 CAST receiver-0 CONNECT
+14:25:26 CAST receiver-0 LAUNCH
+14:25:26 CAST t1 CONNECT
+14:25:26 CAST t1 LOAD
+14:25:26 cast yayin adresi http://10.0.2.16:8080/t/***/ana.m3u8
+14:25:44 CAST receiver-0 STOP
+14:25:44 CAST baglanti bitti
+14:26:05 DLNA Stop
+14:26:05 DLNA SetAVTransportURI
+14:26:06 DLNA Play
+14:26:06 dlna yayin adresi http://10.0.2.16:8080/t/***/canli.ts
+14:26:23 DLNA Stop
+14:26:48 DLNA Stop
+14:26:48 DLNA SetAVTransportURI
+14:26:48 DLNA Play
+14:26:48 dlna yayin adresi http://10.0.2.16:8080/t/***/canli.ts
+14:27:06 DLNA Stop

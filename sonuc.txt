@@ -1,0 +1,252 @@
+Starting: Intent { cmp=com.berathayta.ekranyansit/.MainActivity (has extras) }
+Status: ok
+LaunchState: COLD
+Activity: com.berathayta.ekranyansit/.MainActivity
+TotalTime: 1725
+WaitTime: 1730
+Complete
+== liste
+Bu ağdaki ekranlar [20,44][300,83]
+Wi-Fi bağlı · 10.0.2.16 [20,83][300,108]
+Kodu okut [20,124][300,184]
+Monitördeki koda telefonu tut. [20,184][300,208]
+Test Cast, Kablosuz, Yansıt [36,226][284,294]
+Test Cast [76,240][229,262]
+Kablosuz [76,262][229,280]
+Yansıt [239,249][284,271]
+Test TV, Kablosuz, Yansıt [36,295][284,363]
+Test TV [76,309][229,331]
+Kablosuz [76,331][229,349]
+Yansıt [239,318][284,340]
+Kod sayfası açık değilse, Adres ve PIN'i elle yaz, Aç [36,364][284,432]
+Kod sayfası açık değilse [76,378][255,400]
+Adres ve PIN'i elle yaz [76,400][255,418]
+Aç [265,387][284,409]
+Miracast ekranlar, Samsung Smart View ile, Aç [36,433][284,501]
+Miracast ekranlar [76,447][255,469]
+Samsung Smart View ile [76,469][255,487]
+Aç [265,456][284,478]
+Yeniden ara [20,519][300,571]
+Bilgisayarsız kablolu monitör ağda görünmez. USB-C–HDMI adaptörü takınca görüntü kendiliğinden gelir. [20,579][300,633]
+== tarayici
+Bu ağdaki ekranlar [20,44][300,83]
+Wi-Fi bağlı · 10.0.2.16 [20,83][300,108]
+Monitördeki bilgisayarda aç [36,138][284,169]
+Bilgisayar aynı Wi-Fi veya ağda olmalı. Tarayıcıya bu adresi yaz: [36,169][284,210]
+http://10.0.2.16:8080 [36,210][284,244]
+PIN  253 112 [36,244][284,288]
+Adres ve PIN'i içeren QR kod [65,300][255,490]
+Tablet veya telefonda QR'ı okut, PIN kendiliğinden girilir. [36,490][284,529]
+Paylaşımı durdur [20,557][300,609]
+pin uzunlugu 6
+pinsiz 403
+pin 200
+jpeg sayisi 7
+== kod ile (ilk kez kamerayla)
+Starting: Intent { cmp=com.berathayta.ekranyansit/.MainActivity (has extras) }
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+Bu ağdaki ekranlar [20,44][300,83]
+Wi-Fi bağlı · 10.0.2.16 [20,83][300,108]
+Monitörde gösteriliyor [36,138][284,169]
+Bitince durdur'a bas, monitör kod sayfasına döner. [36,169][284,210]
+Paylaşımı durdur [20,238][300,290]
+== tek dokunuş (kamerasız, kayıtlı monitör)
+Starting: Intent { cmp=com.berathayta.ekranyansit/.MainActivity }
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+Bu ağdaki ekranlar [20,44][300,83]
+Wi-Fi bağlı · 10.0.2.16 [20,83][300,108]
+Monitör 7219'a yansıt [20,124][300,184]
+Son kullandığın ekran. Tek dokunuş. [20,184][300,208]
+Kodu okut [20,222][300,282]
+Yeni bir monitör eklemek için koda tut. [20,282][300,306]
+Test Cast, Kablosuz, Yansıt [36,324][284,392]
+Test Cast [76,338][229,360]
+Kablosuz [76,360][229,378]
+Yansıt [239,347][284,369]
+Test TV, Kablosuz, Yansıt [36,393][284,461]
+Test TV [76,407][229,429]
+BEKLEME BITTI: acildi=2 gelmedi
+Bu ağdaki ekranlar [20,44][300,83]
+Wi-Fi bağlı · 10.0.2.16 [20,83][300,108]
+Monitör bağlanamadı. Telefonla bilgisayar aynı ağda olmayabilir. Adresi elle yazıp dene. [36,138][284,195]
+Monitördeki bilgisayarda aç [36,195][284,226]
+SON ACILDI=1
+konsol Failed to load resource: the server responded with a status of 404 (File not found)
+okunan kod uzunlugu 45 EY2:
+konsol Failed to load resource: the server responded with a status of 404 (Not Found)
+MONITOR ACILDI 1
+[ WARN:0@27.789] global loadsave.cpp:279 findDecoder imread_('�PNG
+
+'): can't open/read file: check file path/integrity
+konsol Failed to load resource: net::ERR_EMPTY_RESPONSE
+Traceback (most recent call last):
+  File "/home/runner/work/ekran/ekran/test/bulusma.py", line 33, in <module>
+    k2=cv2.QRCodeDetector().detectAndDecode(cv2.imread((pg.screenshot(path=f'{OUT}/9-geri.png') or f'{OUT}/9-geri.png')))[0]
+       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+cv2.error: OpenCV(5.1.0) /io/opencv/modules/objdetect/src/qrcode.cpp:27: error: (-215:Assertion failed) !img.empty() in function 'checkQRInputImage'
+
+== yanlis kod
+2026/12/27 14:24:57 socat[4566] W exiting on signal 15
+Starting: Intent { cmp=com.berathayta.ekranyansit/.MainActivity (has extras) }
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+Bu, Ekran Yansıt kodu değil. Monitördeki kodu okut. [36,138][284,183]
+== listeden bağlan (sonra hatırlama)
+Starting: Intent { cmp=com.berathayta.ekranyansit/.MainActivity (has extras) }
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+== Test Cast
+Bu ağdaki ekranlar [20,44][300,83]
+Wi-Fi bağlı · 10.0.2.16 [20,83][300,108]
+Test Cast ekranında gösteriliyor [36,138][284,190]
+== Test TV
+Bu ağdaki ekranlar [20,44][300,83]
+Wi-Fi bağlı · 10.0.2.16 [20,83][300,108]
+Test TV ekranında gösteriliyor [36,138][284,169]
+== kayıtlı ekrandan tek dokunuş (taramasız)
+Starting: Intent { cmp=com.berathayta.ekranyansit/.MainActivity }
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+Bu ağdaki ekranlar [20,44][300,83]
+Wi-Fi bağlı · 10.0.2.16 [20,83][300,108]
+Test TV'a yansıt [20,124][300,184]
+Son kullandığın ekran. Tek dokunuş. [20,184][300,208]
+Test Cast, Kayıtlı ekran, Yansıt [36,226][284,294]
+Test Cast [76,240][229,262]
+Kayıtlı ekran [76,262][229,280]
+Yansıt [239,249][284,271]
+Monitör 7219, Kayıtlı monitör, Yansıt [36,295][284,363]
+Monitör 7219 [76,309][229,331]
+Kayıtlı monitör [76,331][229,349]
+Yansıt [239,318][284,340]
+Bu ağdaki ekranlar [20,44][300,83]
+Wi-Fi bağlı · 10.0.2.16 [20,83][300,108]
+Test TV ekranında gösteriliyor [36,138][284,169]
+== yayinlar
+sonuc/cast.ts
+program,stream,h264,1920,1080,117
+
+stream,h264,1920,1080,117
+siyah kare 2
+[mjpeg @ 0x55b7354ff3c0] Non full-range YUV is non-standard, set strict_std_compliance to at most unofficial to use it.
+[vost#0:0/mjpeg @ 0x55b73538c780] [enc:mjpeg @ 0x55b7354ea140] Error while opening encoder - maybe incorrect parameters such as bit_rate, rate, width or height.
+[vf#0:0 @ 0x55b735510600] Error sending frames to consumers: Invalid argument
+[vf#0:0 @ 0x55b735510600] Task finished with error code: -22 (Invalid argument)
+[vf#0:0 @ 0x55b735510600] Terminating thread with return code -22 (Invalid argument)
+[vost#0:0/mjpeg @ 0x55b73538c780] [enc:mjpeg @ 0x55b7354ea140] Could not open encoder before EOF
+[vost#0:0/mjpeg @ 0x55b73538c780] Task finished with error code: -22 (Invalid argument)
+[vost#0:0/mjpeg @ 0x55b73538c780] Terminating thread with return code -22 (Invalid argument)
+[out#0/image2 @ 0x55b73535dc80] Nothing was written into output file, because at least one of its streams received no packets.
+sonuc/dlna.ts
+program,stream,h264,1920,1080,121
+
+stream,h264,1920,1080,121
+siyah kare 0
+== tv
+14:22:21 hazir
+14:25:26 CAST receiver-0 CONNECT
+14:25:26 CAST receiver-0 LAUNCH
+14:25:26 CAST t1 CONNECT
+14:25:26 CAST t1 LOAD
+14:25:26 cast yayin adresi http://10.0.2.16:8080/t/***/ana.m3u8
+14:25:44 CAST receiver-0 STOP
+14:25:44 CAST baglanti bitti
+14:26:05 DLNA Stop
+14:26:05 DLNA SetAVTransportURI
+14:26:06 DLNA Play
+14:26:06 dlna yayin adresi http://10.0.2.16:8080/t/***/canli.ts
+14:26:23 DLNA Stop
+14:26:48 DLNA Stop
+14:26:48 DLNA SetAVTransportURI
+14:26:48 DLNA Play
+14:26:48 dlna yayin adresi http://10.0.2.16:8080/t/***/canli.ts
+14:27:06 DLNA Stop
+surec: 2961
+== hatalar
+12-27 14:22:25.381   520  3336 D SystemServerTimingAsync: ssm.onCompletedEventUser-0_{|Unlocked|}_com.android.server.media.projection.MediaProjectionManagerService
+12-27 14:22:25.381   520  3336 V SystemServerTimingAsync: ssm.onCompletedEventUser-0_{|Unlocked|}_com.android.server.media.projection.MediaProjectionManagerService took to complete: 0ms
+12-27 14:22:48.715   520  1633 I ActivityTaskManager: START u0 {cmp=com.android.systemui/.media.MediaProjectionPermissionActivity (has extras)} with LAUNCH_SINGLE_TOP from uid 10192 (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+12-27 14:22:49.237   520   823 D CoreBackPreview: Window{c9c73e u0 com.android.systemui/com.android.systemui.media.MediaProjectionPermissionActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@5dc6bef, mPriority=0, mIsAnimationCallback=false}
+12-27 14:22:49.357   835   870 V WindowManagerShell: onTransitionReady android.os.BinderProxy@3b894d1: {id=8 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=TRANSLUCENT|FILLS_TASK leash=Surface(name=ActivityRecord{865b5e7 u0 com.android.systemui/.media.MediaProjectionPermissionActivity)/@0xe27cc64 sb=Rect(0, 0 - 0, 0) eb
+12-27 14:22:49.359   835   870 V WindowManagerShell: Transition doesn't have explicit remote, search filters for match for {id=8 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=TRANSLUCENT|FILLS_TASK leash=Surface(name=ActivityRecord{865b5e7 u0 com.android.systemui/.media.MediaProjectionPermissionActivity)/@0xe27cc64 sb=
+12-27 14:22:49.362   835   870 V WindowManagerShell: start default transition animation, info = {id=8 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=TRANSLUCENT|FILLS_TASK leash=Surface(name=ActivityRecord{865b5e7 u0 com.android.systemui/.media.MediaProjectionPermissionActivity)/@0xe27cc64 sb=Rect(0, 0 - 0, 0) eb=Rect(0
+12-27 14:22:49.431   520   537 I ActivityTaskManager: Displayed com.android.systemui/.media.MediaProjectionPermissionActivity for user 0: +614ms
+12-27 14:22:49.538   520   537 V WindowManager:     info={id=8 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=TRANSLUCENT|FILLS_TASK leash=Surface(name=ActivityRecord{865b5e7 u0 com.android.systemui/.media.MediaProjectionPermissionActivity)/@0xed932ec sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 320, 640) d=-1->0 r=-1->0:-1}]}
+12-27 14:22:54.999   520   537 V WindowManager:     info={id=9 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=CLOSE f=TRANSLUCENT|FILLS_TASK leash=Surface(name=ActivityRecord{865b5e7 u0 com.android.systemui/.media.MediaProjectionPermissionActivity)/@0xed932ec sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+12-27 14:22:55.000   835   870 V WindowManagerShell: onTransitionReady android.os.BinderProxy@eb868c7: {id=9 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=CLOSE f=TRANSLUCENT|FILLS_TASK leash=Surface(name=ActivityRecord{865b5e7 u0 com.android.systemui/.media.MediaProjectionPermissionActivity)/@0x5836092 sb=Rect(0, 0 - 320, 64
+12-27 14:22:55.000   835   870 V WindowManagerShell: Transition doesn't have explicit remote, search filters for match for {id=9 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=CLOSE f=TRANSLUCENT|FILLS_TASK leash=Surface(name=ActivityRecord{865b5e7 u0 com.android.systemui/.media.MediaProjectionPermissionActivity)/@0x5836092 sb
+12-27 14:22:55.000   835   870 V WindowManagerShell: start default transition animation, info = {id=9 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=CLOSE f=TRANSLUCENT|FILLS_TASK leash=Surface(name=ActivityRecord{865b5e7 u0 com.android.systemui/.media.MediaProjectionPermissionActivity)/@0x5836092 sb=Rect(0, 0 - 320, 640) eb=R
+12-27 14:22:55.028   520  2593 D CoreBackPreview: Window{c9c73e u0 com.android.systemui/com.android.systemui.media.MediaProjectionPermissionActivity}: Setting back callback null
+12-27 14:22:55.044   520  1632 W InputManager-JNI: Input channel object 'c9c73e com.android.systemui/com.android.systemui.media.MediaProjectionPermissionActivity (client)' was disposed without first being removed with the input manager!
+12-27 14:22:55.146   520  1209 I DisplayDeviceRepository: Display device added: DisplayDeviceInfo{"EkranYansit": uniqueId="virtual:com.berathayta.ekranyansit,10192,EkranYansit,0", 1920 x 1080, modeId 2, renderFrameRate 60.0, defaultModeId 2, supportedModes [{id=2, width=1920, height=1080, fps=60.0, alternativeRefreshRates=[], su
+12-27 14:22:55.150   520  1209 I LogicalDisplayMapper: Adding new display: 2: DisplayInfo{"EkranYansit", displayId 2, displayGroupId 0, FLAG_PRIVATE, FLAG_PRESENTATION, real 1920 x 1080, largest app 1920 x 1080, smallest app 1920 x 1080, appVsyncOff 0, presDeadline 16666666, mode 260.0, defaultMode 2, modes [{id=2, width=1920, h
+12-27 14:22:55.239   520  1209 I DisplayDevice: [2] Layerstack set to 2 for virtual:com.berathayta.ekranyansit,10192,EkranYansit,0
+12-27 14:22:55.296   520   564 I DisplayPowerController2[2]: BrightnessEvent: disp=2, physDisp=virtual:com.berathayta.ekranyansit,10192,EkranYansit,0, brt=0.0, initBrt=NaN, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, r
+12-27 14:22:55.410  2961  5108 I EkranYansit: ilk goruntu karesi
+12-27 14:23:13.713   520  2780 I DisplayDeviceRepository: Display device removed: DisplayDeviceInfo{"EkranYansit": uniqueId="virtual:com.berathayta.ekranyansit,10192,EkranYansit,0", 1920 x 1080, modeId 2, renderFrameRate 60.0, defaultModeId 2, supportedModes [{id=2, width=1920, height=1080, fps=60.0, alternativeRefreshRates=[], 
+12-27 14:23:13.716  2961  5128 V MediaProjection: Dispatch stop to 1 callbacks.
+12-27 14:23:22.799   835   870 V WindowManagerShell: Transition requested: android.os.BinderProxy@b9dc70b TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=com.berathayta.ekranyansit/.MainActivity } baseActivity=ComponentInfo{com.berath
+12-27 14:23:22.799   520  2314 I ActivityTaskManager: START u0 {cmp=com.android.systemui/.media.MediaProjectionPermissionActivity (has extras)} with LAUNCH_SINGLE_TOP from uid 10192 (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+12-27 14:23:22.866   520  2593 D CoreBackPreview: Window{c1fa7a2 u0 com.android.systemui/com.android.systemui.media.MediaProjectionPermissionActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@110a908, mPriority=0, mIsAnimationCallback=false}
+12-27 14:23:22.899   835   870 V WindowManagerShell: onTransitionReady android.os.BinderProxy@b9dc70b: {id=11 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=TRANSLUCENT|FILLS_TASK leash=Surface(name=ActivityRecord{a542eb5 u0 com.android.systemui/.media.MediaProjectionPermissionActivity)/@0xd276e8c sb=Rect(0, 0 - 0, 0) eb
+12-27 14:23:22.900   835   870 V WindowManagerShell: Transition doesn't have explicit remote, search filters for match for {id=11 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=TRANSLUCENT|FILLS_TASK leash=Surface(name=ActivityRecord{a542eb5 u0 com.android.systemui/.media.MediaProjectionPermissionActivity)/@0xd276e8c sb=
+12-27 14:23:22.900   835   870 V WindowManagerShell: start default transition animation, info = {id=11 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=TRANSLUCENT|FILLS_TASK leash=Surface(name=ActivityRecord{a542eb5 u0 com.android.systemui/.media.MediaProjectionPermissionActivity)/@0xd276e8c sb=Rect(0, 0 - 0, 0) eb=Rect(0
+12-27 14:23:22.901   520   537 I ActivityTaskManager: Displayed com.android.systemui/.media.MediaProjectionPermissionActivity for user 0: +107ms
+12-27 14:23:22.901   520   537 V WindowManager: Sent Transition #11 createdAt=12-27 14:23:22.791 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=com.berathayta.ekranyansit/.MainActivity } baseActivity=ComponentInfo{com.ber
+12-27 14:23:22.902   520   537 V WindowManager:     info={id=11 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=TRANSLUCENT|FILLS_TASK leash=Surface(name=ActivityRecord{a542eb5 u0 com.android.systemui/.media.MediaProjectionPermissionActivity)/@0xbc898a1 sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 320, 640) d=-1->0 r=-1->0:-1}]}
+12-27 14:23:30.141   835   870 V WindowManagerShell: onTransitionReady android.os.BinderProxy@45d05c8: {id=12 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=CLOSE f=TRANSLUCENT|FILLS_TASK leash=Surface(name=ActivityRecord{a542eb5 u0 com.android.systemui/.media.MediaProjectionPermissionActivity)/@0xfb01e47 sb=Rect(0, 0 - 320, 6
+12-27 14:23:30.141   835   870 V WindowManagerShell: Transition doesn't have explicit remote, search filters for match for {id=12 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=CLOSE f=TRANSLUCENT|FILLS_TASK leash=Surface(name=ActivityRecord{a542eb5 u0 com.android.systemui/.media.MediaProjectionPermissionActivity)/@0xfb01e47 s
+12-27 14:23:30.141   835   870 V WindowManagerShell: start default transition animation, info = {id=12 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=CLOSE f=TRANSLUCENT|FILLS_TASK leash=Surface(name=ActivityRecord{a542eb5 u0 com.android.systemui/.media.MediaProjectionPermissionActivity)/@0xfb01e47 sb=Rect(0, 0 - 320, 640) eb=
+12-27 14:23:30.142   520   537 V WindowManager:     info={id=12 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=CLOSE f=TRANSLUCENT|FILLS_TASK leash=Surface(name=ActivityRecord{a542eb5 u0 com.android.systemui/.media.MediaProjectionPermissionActivity)/@0xbc898a1 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+12-27 14:23:30.178   520  2593 D CoreBackPreview: Window{c1fa7a2 u0 com.android.systemui/com.android.systemui.media.MediaProjectionPermissionActivity}: Setting back callback null
+12-27 14:23:30.178   520  1209 W InputManager-JNI: Input channel object 'c1fa7a2 com.android.systemui/com.android.systemui.media.MediaProjectionPermissionActivity (client)' was disposed without first being removed with the input manager!
+12-27 14:23:30.178   520   592 I DisplayDeviceRepository: Display device added: DisplayDeviceInfo{"EkranYansit": uniqueId="virtual:com.berathayta.ekranyansit,10192,EkranYansit,0", 1920 x 1080, modeId 3, renderFrameRate 60.0, defaultModeId 3, supportedModes [{id=3, width=1920, height=1080, fps=60.0, alternativeRefreshRates=[], su
+12-27 14:23:30.179   520   592 I LogicalDisplayMapper: Adding new display: 3: DisplayInfo{"EkranYansit", displayId 3, displayGroupId 0, FLAG_PRIVATE, FLAG_PRESENTATION, real 1920 x 1080, largest app 1920 x 1080, smallest app 1920 x 1080, appVsyncOff 0, presDeadline 16666666, mode 360.0, defaultMode 3, modes [{id=3, width=1920, h
+12-27 14:23:30.179   520  1209 I DisplayDevice: [3] Layerstack set to 3 for virtual:com.berathayta.ekranyansit,10192,EkranYansit,0
+12-27 14:23:30.204   520   564 I DisplayPowerController2[3]: BrightnessEvent: disp=3, physDisp=virtual:com.berathayta.ekranyansit,10192,EkranYansit,0, brt=0.0, initBrt=NaN, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, r
+12-27 14:23:30.213  2961  5977 I EkranYansit: ilk goruntu karesi
+12-27 14:23:39.662   520  1826 I DisplayDeviceRepository: Display device removed: DisplayDeviceInfo{"EkranYansit": uniqueId="virtual:com.berathayta.ekranyansit,10192,EkranYansit,0", 1920 x 1080, modeId 3, renderFrameRate 60.0, defaultModeId 3, supportedModes [{id=3, width=1920, height=1080, fps=60.0, alternativeRefreshRates=[], 
+12-27 14:23:39.665  2961  5128 V MediaProjection: Dispatch stop to 1 callbacks.
+12-27 14:23:54.881   520  2781 I ActivityTaskManager: START u0 {cmp=com.android.systemui/.media.MediaProjectionPermissionActivity (has extras)} with LAUNCH_SINGLE_TOP from uid 10192 (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+12-27 14:23:54.881   835   870 V WindowManagerShell: Transition requested: android.os.BinderProxy@b33306f TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=com.berathayta.ekranyansit/.MainActivity } baseActivity=ComponentInfo{com.berath
+12-27 14:23:54.935   520  2593 D CoreBackPreview: Window{c5608bb u0 com.android.systemui/com.android.systemui.media.MediaProjectionPermissionActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@5da13f0, mPriority=0, mIsAnimationCallback=false}
+12-27 14:23:54.940   835   870 V WindowManagerShell: onTransitionReady android.os.BinderProxy@b33306f: {id=14 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=TRANSLUCENT|FILLS_TASK leash=Surface(name=ActivityRecord{30d65f2 u0 com.android.systemui/.media.MediaProjectionPermissionActivity)/@0x7ae769c sb=Rect(0, 0 - 0, 0) eb
+12-27 14:23:54.944   835   870 V WindowManagerShell: Transition doesn't have explicit remote, search filters for match for {id=14 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=TRANSLUCENT|FILLS_TASK leash=Surface(name=ActivityRecord{30d65f2 u0 com.android.systemui/.media.MediaProjectionPermissionActivity)/@0x7ae769c sb=
+12-27 14:23:54.944   835   870 V WindowManagerShell: start default transition animation, info = {id=14 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=TRANSLUCENT|FILLS_TASK leash=Surface(name=ActivityRecord{30d65f2 u0 com.android.systemui/.media.MediaProjectionPermissionActivity)/@0x7ae769c sb=Rect(0, 0 - 0, 0) eb=Rect(0
+12-27 14:23:54.947   520   537 I ActivityTaskManager: Displayed com.android.systemui/.media.MediaProjectionPermissionActivity for user 0: +61ms
+12-27 14:23:54.947   520   537 V WindowManager: Sent Transition #14 createdAt=12-27 14:23:54.877 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=com.berathayta.ekranyansit/.MainActivity } baseActivity=ComponentInfo{com.ber
+12-27 14:23:54.948   520   537 V WindowManager:     info={id=14 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=TRANSLUCENT|FILLS_TASK leash=Surface(name=ActivityRecord{30d65f2 u0 com.android.systemui/.media.MediaProjectionPermissionActivity)/@0xb8dcd69 sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 320, 640) d=-1->0 r=-1->0:-1}]}
+12-27 14:24:02.069   835   870 V WindowManagerShell: onTransitionReady android.os.BinderProxy@3590792: {id=15 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=CLOSE f=TRANSLUCENT|FILLS_TASK leash=Surface(name=ActivityRecord{30d65f2 u0 com.android.systemui/.media.MediaProjectionPermissionActivity)/@0x8cfba19 sb=Rect(0, 0 - 320, 6
+12-27 14:24:02.069   520   537 V WindowManager:     info={id=15 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=CLOSE f=TRANSLUCENT|FILLS_TASK leash=Surface(name=ActivityRecord{30d65f2 u0 com.android.systemui/.media.MediaProjectionPermissionActivity)/@0xb8dcd69 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+12-27 14:24:02.069   835   870 V WindowManagerShell: Transition doesn't have explicit remote, search filters for match for {id=15 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=CLOSE f=TRANSLUCENT|FILLS_TASK leash=Surface(name=ActivityRecord{30d65f2 u0 com.android.systemui/.media.MediaProjectionPermissionActivity)/@0x8cfba19 s
+12-27 14:24:02.069   835   870 V WindowManagerShell: start default transition animation, info = {id=15 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=CLOSE f=TRANSLUCENT|FILLS_TASK leash=Surface(name=ActivityRecord{30d65f2 u0 com.android.systemui/.media.MediaProjectionPermissionActivity)/@0x8cfba19 sb=Rect(0, 0 - 320, 640) eb=
+12-27 14:24:02.094   520  1209 W InputManager-JNI: Input channel object 'c5608bb com.android.systemui/com.android.systemui.media.MediaProjectionPermissionActivity (client)' was disposed without first being removed with the input manager!
+12-27 14:24:02.113   520  2781 I DisplayDeviceRepository: Display device added: DisplayDeviceInfo{"EkranYansit": uniqueId="virtual:com.berathayta.ekranyansit,10192,EkranYansit,0", 1920 x 1080, modeId 4, renderFrameRate 60.0, defaultModeId 4, supportedModes [{id=4, width=1920, height=1080, fps=60.0, alternativeRefreshRates=[], su
+12-27 14:24:02.113   520  2781 I LogicalDisplayMapper: Adding new display: 4: DisplayInfo{"EkranYansit", displayId 4, displayGroupId 0, FLAG_PRIVATE, FLAG_PRESENTATION, real 1920 x 1080, largest app 1920 x 1080, smallest app 1920 x 1080, appVsyncOff 0, presDeadline 16666666, mode 460.0, defaultMode 4, modes [{id=4, width=1920, h
+12-27 14:24:02.119   520  2781 I DisplayDevice: [4] Layerstack set to 4 for virtual:com.berathayta.ekranyansit,10192,EkranYansit,0
+12-27 14:24:02.129   520   564 I DisplayPowerController2[4]: BrightnessEvent: disp=4, physDisp=virtual:com.berathayta.ekranyansit,10192,EkranYansit,0, brt=0.0, initBrt=NaN, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, r
+12-27 14:24:02.138  2961  6184 I EkranYansit: ilk goruntu karesi
+12-27 14:24:51.382   520   592 I DisplayDeviceRepository: Display device removed: DisplayDeviceInfo{"EkranYansit": uniqueId="virtual:com.berathayta.ekranyansit,10192,EkranYansit,0", 1920 x 1080, modeId 4, renderFrameRate 60.0, defaultModeId 4, supportedModes [{id=4, width=1920, height=1080, fps=60.0, alternativeRefreshRates=[], 
+12-27 14:24:51.388  2961  6103 V MediaProjection: Dispatch stop to 1 callbacks.
+12-27 14:25:15.448   835   870 V WindowManagerShell: Transition requested: android.os.BinderProxy@6e89325 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=com.berathayta.ekranyansit/.MainActivity } baseActivity=ComponentInfo{com.berath
+12-27 14:25:15.449   520  2215 I ActivityTaskManager: START u0 {cmp=com.android.systemui/.media.MediaProjectionPermissionActivity (has extras)} with LAUNCH_SINGLE_TOP from uid 10192 (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+12-27 14:25:15.504   520   591 D CoreBackPreview: Window{5316c85 u0 com.android.systemui/com.android.systemui.media.MediaProjectionPermissionActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@d1afb32, mPriority=0, mIsAnimationCallback=false}
+12-27 14:25:15.517   835   870 V WindowManagerShell: onTransitionReady android.os.BinderProxy@6e89325: {id=19 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=TRANSLUCENT|FILLS_TASK leash=Surface(name=ActivityRecord{8e4d664 u0 com.android.systemui/.media.MediaProjectionPermissionActivity)/@0x5d5e0b2 sb=Rect(0, 0 - 0, 0) eb
+12-27 14:25:15.520   835   870 V WindowManagerShell: Transition doesn't have explicit remote, search filters for match for {id=19 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=TRANSLUCENT|FILLS_TASK leash=Surface(name=ActivityRecord{8e4d664 u0 com.android.systemui/.media.MediaProjectionPermissionActivity)/@0x5d5e0b2 sb=
+12-27 14:25:15.520   835   870 V WindowManagerShell: start default transition animation, info = {id=19 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=TRANSLUCENT|FILLS_TASK leash=Surface(name=ActivityRecord{8e4d664 u0 com.android.systemui/.media.MediaProjectionPermissionActivity)/@0x5d5e0b2 sb=Rect(0, 0 - 0, 0) eb=Rect(0
+12-27 14:25:15.521   520   537 I ActivityTaskManager: Displayed com.android.systemui/.media.MediaProjectionPermissionActivity for user 0: +63ms
+12-27 14:25:15.521   520   537 V WindowManager: Sent Transition #19 createdAt=12-27 14:25:15.443 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=com.berathayta.ekranyansit/.MainActivity } baseActivity=ComponentInfo{com.ber
+12-27 14:25:15.522   520   537 V WindowManager:     info={id=19 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=TRANSLUCENT|FILLS_TASK leash=Surface(name=ActivityRecord{8e4d664 u0 com.android.systemui/.media.MediaProjectionPermissionActivity)/@0x2fa7a39 sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 320, 640) d=-1->0 r=-1->0:-1}]}
+12-27 14:25:22.605   835   870 V WindowManagerShell: onTransitionReady android.os.BinderProxy@f54d3e3: {id=20 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=CLOSE f=TRANSLUCENT|FILLS_TASK leash=Surface(name=ActivityRecord{8e4d664 u0 com.android.systemui/.media.MediaProjectionPermissionActivity)/@0xf6fab5e sb=Rect(0, 0 - 320, 6
+12-27 14:25:22.605   835   870 V WindowManagerShell: Transition doesn't have explicit remote, search filters for match for {id=20 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=CLOSE f=TRANSLUCENT|FILLS_TASK leash=Surface(name=ActivityRecord{8e4d664 u0 com.android.systemui/.media.MediaProjectionPermissionActivity)/@0xf6fab5e s
+12-27 14:25:22.605   835   870 V WindowManagerShell: start default transition animation, info = {id=20 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=CLOSE f=TRANSLUCENT|FILLS_TASK leash=Surface(name=ActivityRecord{8e4d664 u0 com.android.systemui/.media.MediaProjectionPermissionActivity)/@0xf6fab5e sb=Rect(0, 0 - 320, 640) eb=
+12-27 14:25:22.606   520   537 V WindowManager:     info={id=20 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=CLOSE f=TRANSLUCENT|FILLS_TASK leash=Surface(name=ActivityRecord{8e4d664 u0 com.android.systemui/.media.MediaProjectionPermissionActivity)/@0x2fa7a39 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+12-27 14:25:22.627   520  2771 D CoreBackPreview: Window{5316c85 u0 com.android.systemui/com.android.systemui.media.MediaProjectionPermissionActivity}: Setting back callback null
+12-27 14:25:22.628   520  2771 W InputManager-JNI: Input channel object '5316c85 com.android.systemui/com.android.systemui.media.MediaProjectionPermissionActivity (client)' was disposed without first being removed with the input manager!
+12-27 14:25:22.685  2961  6558 D GraphicBufferSource: setting dataspace: 0x104, acquired=0
+12-27 14:25:22.700   520   533 I DisplayDeviceRepository: Display device added: DisplayDeviceInfo{"EkranYansit": uniqueId="virtual:com.berathayta.ekranyansit,10192,EkranYansit,0", 1920 x 1080, modeId 5, renderFrameRate 60.0, defaultModeId 5, supportedModes [{id=5, width=1920, height=1080, fps=60.0, alternativeRefreshRates=[], su
+12-27 14:25:22.701   520   533 I LogicalDisplayMapper: Adding new display: 5: DisplayInfo{"EkranYansit", displayId 5, displayGroupId 0, FLAG_PRIVATE, FLAG_PRESENTATION, real 1920 x 1080, largest app 1920 x 1080, smallest app 1920 x 1080, appVsyncOff 0, presDeadline 16666666, mode 560.0, defaultMode 5, modes [{id=5, width=1920, h
+12-27 14:25:22.743   520   533 I DisplayDevice: [5] Layerstack set to 5 for virtual:com.berathayta.ekranyansit,10192,EkranYansit,0
+12-27 14:25:22.783  2961  6567 D GraphicBufferSource: got buffer with new dataSpace #104
+12-27 14:25:22.791   520   564 I DisplayPowerController2[5]: BrightnessEvent: disp=5, physDisp=virtual:com.berathayta.ekranyansit,10192,EkranYansit,0, brt=0.0, initBrt=NaN, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, r
+12-27 14:25:23.187  2961  6566 I EkranYansit: ilk h264 karesi
+12-27 14:25:44.247   520  1762 I DisplayDeviceRepository: Display device removed: DisplayDeviceInfo{"EkranYansit": uniqueId="virtual:com.berathayta.ekranyansit,10192,EkranYansit,0", 1920 x 1080, modeId 5, renderFrameRate 60.0, defaultModeId 5, supportedModes [{id=5, width=1920, height=1080, fps=60.0, alternativeRefreshRates=[], 
+12-27 14:25:44.253  2961  6103 V MediaProjection: Dispatch stop to 1 callbacks.
+12-27 14:25:44.286  2961  6567 E BufferQueueProducer: [GraphicBufferSource](id:b9100000004,api:1,p:2961,c:2961) cancelBuffer: BufferQueue has been abandoned
