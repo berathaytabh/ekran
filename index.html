@@ -29,11 +29,13 @@ function coz(s){return Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/'
 function yerelMi(u){var m=/^http:\/\/(\d+)\.(\d+)\.(\d+)\.(\d+):\d{2,5}\/#\d{6}$/.exec(u);if(!m)return false;var a=+m[1],b=+m[2];return a==10||a==172&&b>15&&b<32||a==192&&b==168||a==169&&b==254||a==100&&b>63&&b<128}
 async function basla(){
  clearTimeout(tazele);if(es)es.close();
- var ham=crypto.getRandomValues(new Uint8Array(16)),kod=b64(ham),
+ var ham;try{var kk=localStorage.getItem('ey-k');ham=kk?coz(kk):null}catch(e){}if(!ham||ham.length!=16){ham=crypto.getRandomValues(new Uint8Array(16));try{localStorage.setItem('ey-k',b64(ham))}catch(e){}}
+ var ad;try{ad=new URLSearchParams(location.search).get('ad')||localStorage.getItem('ey-ad')}catch(e){}if(!ad){ad='Monitör '+Array.from(ham.slice(0,2)).map(function(x){return x.toString(16).padStart(2,'0')}).join('')}try{localStorage.setItem('ey-ad',ad)}catch(e){}
+ var kod=b64(ham),
  anahtar=await crypto.subtle.importKey('raw',ham,'AES-GCM',false,['decrypt']),
  ozet=new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode('konu:'+kod))),
  konu='ey-'+Array.from(ozet.slice(0,16)).map(function(x){return x.toString(16).padStart(2,'0')}).join('');
- var m=qr('EY1:'+kod),c=document.getElementById('q').getContext('2d');c.fillStyle='#fff';c.fillRect(0,0,37,37);c.fillStyle='#000';m.forEach(function(s,y){s.forEach(function(v,x){if(v)c.fillRect(x+4,y+4,1,1)})});
+ var m=qr('EY2:'+kod+':'+b64(new TextEncoder().encode(ad))),c=document.getElementById('q').getContext('2d');c.fillStyle='#fff';c.fillRect(0,0,37,37);c.fillStyle='#000';m.forEach(function(s,y){s.forEach(function(v,x){if(v)c.fillRect(x+4,y+4,1,1)})});
  var bu=es=new EventSource('https://ntfy.sh/'+konu+'/sse');
  es.onopen=function(){de('Hazır. Telefon bekleniyor.')};
  es.onerror=function(){if(bu===es)de('İnternete bağlanılamıyor, yeniden deneniyor…',true)};
